@@ -81,9 +81,7 @@ Marcos y Herramientas
 | ISO 27001:2013/2022 | Conocimiento aplicado  | Evaluación de controles, políticas |
 | NIST CSF | Aplicado en análisis de casos | Mapeo funcional, identificación de brechas |
 | COBIT 2019 | Aplicado en análisis de casos  | Gobierno de TI, alineación negocio-TI |
-**Wireshark** | Básico | En estudio — configuración de laboratorio local |
 | NIST SP 800-30 | Básico | Gestión de riesgos tecnológicos |
-| Python (SoloLearn) | Básico | Automatización de tareas |
 
 ---
 
