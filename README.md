@@ -83,6 +83,10 @@ Marcos y Herramientas
 | COBIT 2019 | Aplicado en análisis de casos  | Gobierno de TI, alineación negocio-TI |
 | NIST SP 800-30 | Básico | Gestión de riesgos tecnológicos |
 
+> Nota: esta tabla solo incluye marcos y herramientas con trabajo aplicado.
+> documentado en este portafolio. Herramientas en fase de estudio se agregan.
+> cuando exista evidencia de uso (scripts, laboratorios, análisis publicados).
+
 ---
 
 Proyectos Destacados 📂
